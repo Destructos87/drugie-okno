@@ -6,7 +6,7 @@
         x:Class="okno.MainWindow"
         Title="okno">
     <StackPanel HorizontalAlignment="Stretch">
-        <TextBlock Text="Drugie Okno" HorizontalAlignment="Center" TextDecorations="Underline" FontWeight="Bold" />
+        <TextBlock Text="Drugie Okno" HorizontalAlignment="Center" TextDecorations="Underline" FontWeight="Bold" FontSize="28" />
         <TextBlock Text="Warsztat" HorizontalAlignment="Center" />
         <TextBlock Text="Lorem ipsum dolor sit amet." HorizontalAlignment="Center" Foreground="Blue" />
         
