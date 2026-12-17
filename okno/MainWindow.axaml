@@ -5,5 +5,8 @@
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
         x:Class="okno.MainWindow"
         Title="okno">
-    <TextBlock Text="Warsztat" HorizontalAlignment="Center" />
+    <StackPanel HorizontalAlignment="Center">
+        <TextBlock Text="Drugie Okno" HorizontalAlignment="Center" />
+        <TextBlock Text="Warsztat" HorizontalAlignment="Center" />
+    </StackPanel>
 </Window>
