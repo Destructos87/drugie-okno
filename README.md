@@ -1,3 +1,4 @@
 # drugie-okno
 
 1. Zastąpiono domyślny napis napisem „Warsztat” — diff: 2 linie; rozumiem: 2/2.
+2. Dodano nagłówek „Drugie Okno” bez pogrubienia — diff: 5 linii; rozumiem: 5/5.

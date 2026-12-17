@@ -6,7 +6,7 @@
         x:Class="okno.MainWindow"
         Title="okno">
     <StackPanel HorizontalAlignment="Center">
-        <TextBlock Text="Drugie Okno" HorizontalAlignment="Center" />
+        <TextBlock Text="Drugie Okno" HorizontalAlignment="Center" TextDecorations="Underline" />
         <TextBlock Text="Warsztat" HorizontalAlignment="Center" />
     </StackPanel>
 </Window>
