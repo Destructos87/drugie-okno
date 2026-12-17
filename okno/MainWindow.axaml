@@ -9,7 +9,7 @@
         <TextBlock Text="Drugie Okno" HorizontalAlignment="Center" TextDecorations="Underline" FontWeight="Bold" FontSize="28" />
         <TextBlock Text="Warsztat" HorizontalAlignment="Center" />
         <TextBlock Text="Lorem ipsum dolor sit amet." HorizontalAlignment="Center" Foreground="Blue" />
-        <TextBlock Text="Google"  />
+        <TextBlock Text="Google"/>
         
     </StackPanel>
 </Window>
