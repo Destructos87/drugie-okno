@@ -9,3 +9,4 @@
 7. Zmieniono kolor tekstu „Lorem ipsum” na niebieski — diff: 1 linia; rozumiem: 1/1.
 8. Zwiększono rozmiar nagłówka do 28 — diff: 1 linia; rozumiem: 1/1.
 9. Dodano tekst „Google” — diff: 1 linia; rozumiem: 1/1.
+10. Dodano hyperlink prowadzący do google.com — diff: 1 linia; rozumiem: 1/1.
