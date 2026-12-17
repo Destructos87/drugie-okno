@@ -7,3 +7,4 @@
 5. Dodano  tekst „Lorem ipsum” pod nagłówkiem — diff: 1 linia; rozumiem: 1/1.
 6. Wyśrodkowano tekst „Lorem ipsum” — diff: 1 linia; rozumiem: 1/1.
 7. Zmieniono kolor tekstu „Lorem ipsum” na niebieski — diff: 1 linia; rozumiem: 1/1.
+8. Zwiększono rozmiar nagłówka dwukrotnie — diff: 1 linia; rozumiem: 1/1.
