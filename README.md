@@ -4,3 +4,4 @@
 2. Dodano nagłówek „Drugie Okno” bez pogrubienia — diff: 5 linii; rozumiem: 5/5.
 3. Podkreślono nagłówek „Drugie Okno” — diff: 2 linie; rozumiem: 2/2.
 4. Pogrubiono nagłówek „Drugie Okno” — diff: 2 linie; rozumiem: 2/2.
+5. Dodano  tekst „Lorem ipsum” pod nagłówkiem — diff: 1 linia; rozumiem: 1/1.
