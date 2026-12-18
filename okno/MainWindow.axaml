@@ -4,7 +4,8 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
         x:Class="okno.MainWindow"
-        Title="okno">
+        Title="okno"
+        Background="#A0A0A0">
     <StackPanel HorizontalAlignment="Stretch">
         <TextBlock Text="Drugie Okno" HorizontalAlignment="Center" TextDecorations="Underline" FontWeight="Bold" FontSize="28" />
         <TextBlock Text="Warsztat" HorizontalAlignment="Center" FontStyle="Italic" FontSize="18" />
