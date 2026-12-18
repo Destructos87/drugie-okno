@@ -1,2 +1,3 @@
+# Ignoruj pliki generowane podczas budowania aplikacji
 bin/
 obj/
