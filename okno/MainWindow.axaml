@@ -9,7 +9,8 @@
         <TextBlock Text="Drugie Okno" HorizontalAlignment="Center" TextDecorations="Underline" FontWeight="Bold" FontSize="28" />
         <TextBlock Text="Warsztat" HorizontalAlignment="Center" />
         <TextBlock Text="Lorem ipsum dolor sit amet." HorizontalAlignment="Center" Foreground="Blue" />
-        <HyperlinkButton Content="Google" NavigateUri="https://google.com" />
+        <HyperlinkButton Content="Google" NavigateUri="https://google.com" HorizontalAlignment="Center" />
+    
         
     </StackPanel>
 </Window>
