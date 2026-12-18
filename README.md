@@ -12,3 +12,4 @@
 10. Dodano hyperlink prowadzący do google.com — diff: 1 linia; rozumiem: 1/1.
 11. Wyśrodkowano przycisk „Google” — diff: 1 linia; rozumiem: 1/1.
 12. Zmieniono czcionkę tekstu przykładowego na Courier New — diff: 1 linia; rozumiem: 1/1.
+13. Ustawiono kursywę napisu „Warsztat” — diff: 1 linia; rozumiem: 1/1.
