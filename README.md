@@ -11,3 +11,4 @@
 9. Dodano tekst „Google” — diff: 1 linia; rozumiem: 1/1.
 10. Dodano hyperlink prowadzący do google.com — diff: 1 linia; rozumiem: 1/1.
 11. Wyśrodkowano przycisk „Google” — diff: 1 linia; rozumiem: 1/1.
+12. Zmieniono czcionkę tekstu przykładowego na Courier New — diff: 1 linia; rozumiem: 1/1.
