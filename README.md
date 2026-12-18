@@ -14,3 +14,4 @@
 12. Zmieniono czcionkę tekstu przykładowego na Courier New — diff: 1 linia; rozumiem: 1/1.
 13. Ustawiono kursywę napisu „Warsztat” — diff: 1 linia; rozumiem: 1/1.
 14. Zmieniono rozmiar napisu „Warsztat” na 18 — diff: 1 linia; rozumiem: 1/1.
+15. Ustawiono tło okna na szary kolor `#A0A0A0` — diff: 1 linia; rozumiem: 1/1.
